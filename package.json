@@ -1,0 +1,9 @@
+{
+  "name": "nolove-telegram-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "bot.js",
+  "engines": { "node": ">=24" },
+  "scripts": { "start": "node bot.js" }
+}
